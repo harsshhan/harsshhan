@@ -1,20 +1,30 @@
-# Hi, I’m Harshan A M 👋
+# Hey, I'm Harshan 👋
 
-I build APIs with Python and Go and mobile apps with Flutter. Lately, I’ve been spending most of my time on what happens after an API accepts a request.
+I'm a software developer based in India, primarily focused on backend engineering and cloud computing.
 
-## What I’m building
+I enjoy building backend services, designing APIs, and understanding how distributed systems work under the hood. I also build cross-platform mobile applications using Flutter.
 
-[**Bulk Certificate Generator**](https://github.com/harsshhan/bulk-certificate-generator) turns a batch of recipient details into individual PDF certificates.
+My current interests include system design, event-driven architecture, database optimization and cloud infrastructure.
 
-**What happens if the database saves a job but the queue never gets the message?**
+## Tech Stack
 
-I used the transactional outbox pattern. FastAPI saves the job and a record of pending work in the same PostgreSQL transaction. If the queue is unavailable, that record stays in the database for a later attempt.
+![Go, Python, Dart, FastAPI, PostgreSQL, Redis, AWS, Flutter, Docker, Git and Postman](https://skillicons.dev/icons?i=go,py,dart,fastapi,postgres,redis,aws,flutter,docker,git,postman)
 
-An AWS Lambda function reads pending records and sends certificate IDs to Amazon SQS. A separate worker generates each PDF and uploads it to a private Supabase Storage bucket.
+| Category | Technologies |
+| --- | --- |
+| Languages | Go, Python, Dart, SQL |
+| Backend | FastAPI, Gin |
+| Databases | PostgreSQL, Redis |
+| Cloud | AWS Lambda, SQS, EventBridge |
+| Mobile | Flutter |
+| Tools | Docker, Git, Postman |
 
-## Other projects
+## Featured Projects
 
-- [**Real-Time Messaging System**](https://github.com/harsshhan/real-time-messaging-system) · Exploring real-time communication in Go.
-- [**Billify**](https://github.com/harsshhan/Billify) · A Python app for creating bills and managing inventory.
+- [**Bulk Certificate Generator**](https://github.com/harsshhan/bulk-certificate-generator) — Event-driven certificate generation using FastAPI, AWS and PostgreSQL.
+- [**Real-Time Messaging System**](https://github.com/harsshhan/real-time-messaging-system) — Real-time messaging application built with Go.
+- [**Billify**](https://github.com/harsshhan/Billify) — Billing and inventory management software built with Python.
 
-[LinkedIn](https://www.linkedin.com/in/harshan-am/) · [Email](mailto:harshanmathi06@gmail.com)
+## Connect
+
+[LinkedIn](https://linkedin.com/in/harshan-am/) · [Email](mailto:harshanmathi06@gmail.com)
