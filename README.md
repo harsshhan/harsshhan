@@ -1,46 +1,24 @@
-# Hi there, I'm Harsshhan! 👋
+# Hi, I’m Harshan A M 👋
 
-Welcome to my GitHub profile! I’m a software developer interested in open-source projects, app development, and backend development.
+I build APIs with Python and Go and mobile apps with Flutter. Lately, I’ve been spending most of my time on what happens after an API accepts a request.
 
-## About Me
+## What I’m building
 
-- 🌱 I’m currently learning Machine Learning and improving my skills in backend development.  
-- 💡 I enjoy simplifying complex problems and working on innovative projects.  
-- 🚀 I’m passionate about building tech solutions that make a real impact, especially in AI and speech-related applications.  
-- 🎓 I have experience in app development, backend development, and machine learning.  
-- 💬 Ask me about anything related to Flutter, FastAPI, Python, or AI/ML.  
+[**Bulk Certificate Generator**](https://github.com/harsshhan/bulk-certificate-generator) turns a batch of recipient details into individual PDF certificates.
 
-## Technologies & Tools
+**What happens if the database saves a job but the queue never gets the message?**
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)  
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)  
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)  
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)  
+I used the transactional outbox pattern. FastAPI saves the job and a record of pending work in the same PostgreSQL transaction. If the queue is unavailable, that record stays in the database for a later attempt.
 
-## GitHub Stats
+An AWS Lambda function reads pending records and sends certificate IDs to Amazon SQS. A separate worker generates each PDF and uploads it to a private Supabase Storage bucket.
 
-![img](https://gitmystat.vercel.app/user?theme=gold&username=harsshhan)
-<br>
+## Other projects
 
-<br>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=harsshhan&theme=dark&hide_border=true" alt="GitHub Streak" />
+- [**Real-Time Messaging System**](https://github.com/harsshhan/real-time-messaging-system) · Exploring real-time communication in Go.
+- [**Billify**](https://github.com/harsshhan/Billify) · A Python app for creating bills and managing inventory.
 
-## Top Languages
+## What I’m learning
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsshhan&layout=compact&theme=radical)
+I’m digging deeper into Go concurrency and AWS. One question I’m working through is how to retry a job safely when a worker has uploaded the PDF but hasn’t marked the job complete.
 
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/harshan-am/)
-- [Email](mailto:harshanmathi06@gmail.com)
-
-## Recent Projects
-
-- [Passket](https://github.com/harsshhan/passket): A Secure yet Transparent way to store your password locked behind a 4-digit pin
-- [Billify](https://github.com/harsshhan/Billify): A simple user-friendly Billing Software and Inventory Management
-- [ToDo app](https://github.com/harsshhan/ToDoApp): A simpel ToDo app developed using flutter.
-
-Feel free to reach out if you want to collaborate on any projects or just want to chat about tech!
+[LinkedIn](https://www.linkedin.com/in/harshan-am/) · [Email](mailto:harshanmathi06@gmail.com)
