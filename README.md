@@ -17,8 +17,4 @@ An AWS Lambda function reads pending records and sends certificate IDs to Amazon
 - [**Real-Time Messaging System**](https://github.com/harsshhan/real-time-messaging-system) · Exploring real-time communication in Go.
 - [**Billify**](https://github.com/harsshhan/Billify) · A Python app for creating bills and managing inventory.
 
-## What I’m learning
-
-I’m digging deeper into Go concurrency and AWS. One question I’m working through is how to retry a job safely when a worker has uploaded the PDF but hasn’t marked the job complete.
-
 [LinkedIn](https://www.linkedin.com/in/harshan-am/) · [Email](mailto:harshanmathi06@gmail.com)
